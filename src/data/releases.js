@@ -105,12 +105,12 @@ export const RELEASES = [
     description: 'King Fergo and Structure, released 14 May 2026.',
   },
   {
-    title: 'Still Doing Me',
+    title: 'Still Doing Me (EP)',
     artist: 'Assign',
-    type: 'Single · 2026',
+    type: 'EP · 2026',
     image: 'https://i1.sndcdn.com/artworks-Qv490tjeQCSzENfX-0y3DCw-t300x300.jpg',
-    links: [{ label: 'SoundCloud', href: 'https://soundcloud.com/sabelomoloi07/still-doing-me-2' }],
-    description: 'Posted on SoundCloud on 9 January 2026. Assign calls it a token of appreciation for the people who have followed him from the start.',
+    links: [{ label: 'SoundCloud', href: 'https://soundcloud.com/sabelomoloi07/sets/still-doing-me-ep' }],
+    description: 'Four tracks on SoundCloud, released 6 February 2026: Intro, Still Doing Me, Intuitive and Snowball Effect. Assign calls it a token of appreciation for the people who have followed him from the start.',
   },
   {
     title: 'Paradise',

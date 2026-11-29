@@ -12,16 +12,17 @@ export function spotifyEmbed(href) {
   }
 }
 
+// A set (an EP or playlist) gets room to list its tracks; a single track is one bar.
 export function soundcloudEmbed(href) {
   try {
-    new URL(href);
+    const isSet = new URL(href).pathname.includes('/sets/');
     return {
       src:
         'https://w.soundcloud.com/player/?url=' +
         encodeURIComponent(href) +
         '&color=%23ff5500&auto_play=false&hide_related=false' +
         '&show_comments=false&show_user=true&show_reposts=false&show_teaser=false',
-      height: 166,
+      height: isSet ? 450 : 166,
     };
   } catch {
     return null;

@@ -31,17 +31,17 @@ describe('Releases', () => {
   it('plays a SoundCloud release in the SoundCloud player, not Spotify', () => {
     render(<Releases />)
     fireEvent.click(screen.getByRole('button', { name: /show all/i }))
-    fireEvent.click(screen.getByRole('button', { name: /^Still Doing Me/ }))
+    fireEvent.click(screen.getByRole('button', { name: /^Still Doing Me \(EP\)/ }))
 
-    const dialog = screen.getByRole('dialog', { name: 'Still Doing Me' })
+    const dialog = screen.getByRole('dialog', { name: 'Still Doing Me (EP)' })
     expect(within(dialog).getByRole('link', { name: /open in soundcloud/i })).toHaveAttribute(
       'href',
-      'https://soundcloud.com/sabelomoloi07/still-doing-me-2',
+      'https://soundcloud.com/sabelomoloi07/sets/still-doing-me-ep',
     )
     expect(within(dialog).queryByRole('link', { name: /open in spotify/i })).toBeNull()
 
-    fireEvent.click(within(dialog).getByRole('button', { name: /play still doing me on soundcloud/i }))
-    expect(dialog.querySelector('iframe').src).toMatch(/^https:\/\/w\.soundcloud\.com\/player\/\?url=https%3A%2F%2Fsoundcloud\.com%2Fsabelomoloi07%2Fstill-doing-me-2/)
+    fireEvent.click(within(dialog).getByRole('button', { name: /play still doing me \(ep\) on soundcloud/i }))
+    expect(dialog.querySelector('iframe').src).toMatch(/^https:\/\/w\.soundcloud\.com\/player\/\?url=https%3A%2F%2Fsoundcloud\.com%2Fsabelomoloi07%2Fsets%2Fstill-doing-me-ep/)
   })
 
   it('opens release details in a dialog and returns focus when closed with Escape', async () => {

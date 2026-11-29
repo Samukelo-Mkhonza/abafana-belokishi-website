@@ -275,6 +275,8 @@ section[id]:focus { outline: none; }
 
 .btn--spotify { background: var(--spotify); color: #0b0b0c; }
 .btn--spotify:hover { background: #1ed760; }
+.btn--soundcloud { background: #ff5500; color: #0b0b0c; }
+.btn--soundcloud:hover { background: #ff7a33; }
 .btn--whatsapp { background: transparent; border-color: var(--border); color: var(--text); }
 .btn--whatsapp svg { color: var(--whatsapp); }
 .btn--whatsapp:hover { border-color: var(--whatsapp); }

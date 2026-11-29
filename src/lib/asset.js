@@ -5,10 +5,11 @@ export function asset(path) {
 }
 
 // Spotify serves the same cover at 64/300/640px (the prefix selects the size) and
-// Deezer at any square size in the path, so both can be upgraded for the hero.
+// Deezer at any square size in the path, and SoundCloud at 300 or 500px, so all can be upgraded.
 export function largeCover(url) {
   return url
     .replace('https://i.scdn.co/image/ab67616d00001e02', 'https://i.scdn.co/image/ab67616d0000b273')
+    .replace(/(i1\.sndcdn\.com\/artworks-[\w-]+)-t300x300\./, '$1-t500x500.')
     .replace(/(cdn-images\.dzcdn\.net\/images\/cover\/\w+)\/500x500-/, '$1/1000x1000-');
 }
 

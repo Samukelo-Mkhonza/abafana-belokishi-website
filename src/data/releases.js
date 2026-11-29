@@ -15,6 +15,30 @@ const YT_EMBED_SRC = YT_PLAYLIST_EMBED_SRC;
 // Deezer in September 2026; keep descriptions to facts that can be checked.
 export const RELEASES = [
   {
+    title: 'They Know',
+    artist: 'Assign',
+    type: 'Single · 2026',
+    image: 'https://i.scdn.co/image/ab67616d00001e02f096dcdf79014db9a91f1e1b',
+    links: [spotify('3wwrMXccPnX4cVLpvBKaaR')],
+    description: 'A solo Assign single, out 27 November 2026.',
+  },
+  {
+    title: 'Fuze',
+    artist: 'King Fergo',
+    type: 'Single · 2026',
+    image: 'https://i.scdn.co/image/ab67616d00001e02fdd3a0cf37a8202ee6a967c3',
+    links: [spotify('4N8GqmgLJfbzyRSY0dnbKA')],
+    description: 'King Fergo with DJ Dot, Ma-Are and Mathu, released 15 October 2026.',
+  },
+  {
+    title: 'Paradise (Deluxe Edition)',
+    artist: 'King Fergo',
+    type: 'Album · 2026',
+    image: 'https://i.scdn.co/image/ab67616d00001e02ad8a1be84b3d4d4ceeb1ac2c',
+    links: [spotify('2yJKIPcprQ2q2mBOIhVmPo')],
+    description: 'Eleven tracks, out 29 September 2026. It builds on the 2024 single Paradise and JMK, adding nine more, including Patini and Dali with uMbali.',
+  },
+  {
     title: "Ngiyam'thanda",
     artist: 'King Fergo',
     type: 'Single · 2026',

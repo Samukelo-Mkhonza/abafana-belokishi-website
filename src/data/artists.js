@@ -8,7 +8,7 @@ export const ARTISTS = [
     slug: 'king-fergo',
     image: asset('images/web/artists/king-fergo.webp'),
     thumb: asset('images/web/artists/king-fergo-sm.webp'),
-    bio: "King Fergo started Abafana Belokishi Entertainment. His first single, SBWL, came out in May 2020 with Structure, and his first album, Amapiano Kwa-K, followed at the end of that year. He has made four albums since then, counting that one: AmaPiano Kwa-K, Vol. 2 (2021), Abafana Belokishi (KePiano One Way) (2022) and Mapholoba (2026).\n\nHe has worked with Ngane Sikobi of Native Rhythms and with Danger, formerly of Big Nuz.\n\nHe makes hip-hop too. In 2023 he put out four rap singles, among them PIKIPIKI (Kasi Flavor), a posse cut with Structure, Rhyme Tyme, Rude P and Styl Makhathaza.",
+    bio: "King Fergo started Abafana Belokishi Entertainment. His first single, SBWL, came out in May 2020 with Structure, and his first album, Amapiano Kwa-K, followed at the end of that year. He has made four albums since then, counting that one: AmaPiano Kwa-K, Vol. 2 (2021), Abafana Belokishi (KePiano One Way) (2022) and Mapholoba (2026). Later in 2026 came Paradise (Deluxe Edition), which grows his 2024 single into eleven tracks, and the single Fuze.\n\nHe has worked with Ngane Sikobi of Native Rhythms and with Danger, formerly of Big Nuz.\n\nHe makes hip-hop too. In 2023 he put out four rap singles, among them PIKIPIKI (Kasi Flavor), a posse cut with Structure, Rhyme Tyme, Rude P and Styl Makhathaza.",
     socials: [
       { platform: 'Spotify',   href: 'https://open.spotify.com/artist/2tyq2nUN54HaJX4FkjRkuJ', handle: 'King Fergo' },
       { platform: 'Instagram', href: 'https://www.instagram.com/realkingfergo?igsh=YnIyYWx1ZGw4azhz', handle: '@realkingfergo' },
@@ -51,7 +51,7 @@ export const ARTISTS = [
     slug: 'assign',
     image: asset('images/web/artists/assign.webp'),
     thumb: asset('images/web/artists/assign-sm.webp'),
-    bio: "Assign is a rapper. On streaming services he goes by Assign_ZA, and he has been posting freestyles on Instagram regularly since 2023. His first Spotify single, X's Change, came out in June 2026. The Get Back, a four-track EP, is on YouTube. In September 2026 he released Your Son Can Rap - Prelude, four more tracks made with the producer IIILESTDON.",
+    bio: "Assign is a rapper. On streaming services he goes by Assign_ZA, and he has been posting freestyles on Instagram regularly since 2023. His first Spotify single, X's Change, came out in June 2026. The Get Back, a four-track EP, is on YouTube. In September 2026 he released Your Son Can Rap - Prelude, four more tracks made with the producer IIILESTDON. His single They Know followed in November 2026.",
     socials: [
       { platform: 'Instagram',  href: 'https://www.instagram.com/assign_da_yungkid?igsh=MXd3MDJoemdmYjkwZw==', handle: '@assign_da_yungkid' },
       { platform: 'Spotify',    href: 'https://open.spotify.com/artist/3XoiNab3csSA07GnFOxptt', handle: 'Assign_ZA' },

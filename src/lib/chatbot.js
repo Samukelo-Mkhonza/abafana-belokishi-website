@@ -55,18 +55,21 @@ const releaseEntries = RELEASES.map((release) => {
   const variants = [release.title, release.title.split(' (')[0], release.title.split(' - ')[0]]
     .map(normalise)
     .filter((v) => v.length >= 3 && v !== LABEL);
-  return { release, variants: [...new Set(variants)] };
+  return { release, full: variants[0], variants: [...new Set(variants)] };
 });
 
 function findRelease(text) {
   const compact = text.replace(/ /g, '');
   let best = null;
-  for (const { release, variants } of releaseEntries) {
+  for (const { release, full, variants } of releaseEntries) {
     for (const v of variants) {
       const squashed = v.replace(/ /g, '');
       // Spaced-out titles like "L E G E N D A R Y" are typed as one word.
       const hit = ` ${text} `.includes(` ${v} `) || (squashed.length >= 8 && compact.includes(squashed));
-      if (hit && (!best || v.length > best.length)) best = { release, length: v.length };
+      // On a tie ("paradise" is both Paradise and the start of Paradise (Deluxe
+      // Edition)), the release whose whole title was typed wins.
+      const score = v.length + (v === full ? 0.5 : 0);
+      if (hit && (!best || score > best.score)) best = { release, score };
     }
   }
   return best?.release ?? null;

@@ -53,8 +53,8 @@ describe('Artists', () => {
 
     const links = within(releases).getAllByRole('link')
     expect(links).toHaveLength(4)
-    expect(links[0]).toHaveAccessibleName(/ngiyam'thanda.*on spotify/i)
-    expect(links[0]).toHaveAttribute('href', 'https://open.spotify.com/album/1WQSuk54VomPv8GDE6Msya')
+    expect(links[0]).toHaveAccessibleName(/fuze.*on spotify/i)
+    expect(links[0]).toHaveAttribute('href', 'https://open.spotify.com/album/4N8GqmgLJfbzyRSY0dnbKA')
   })
 
   it('leaves the releases list out for an artist with none under their own name', () => {

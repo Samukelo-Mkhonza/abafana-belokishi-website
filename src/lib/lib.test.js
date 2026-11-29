@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { asset, largeCover, isArtistLink } from './asset'
-import { spotifyEmbed } from './embeds'
+import { spotifyEmbed, soundcloudEmbed } from './embeds'
 import { validateEnquiry } from './validateEnquiry'
 
 describe('asset', () => {
@@ -28,6 +28,14 @@ describe('isArtistLink', () => {
     expect(isArtistLink('https://evil.example/open.spotify.com/artist/x')).toBe(false)
     expect(isArtistLink('https://open.spotify.com.evil.example/artist/x')).toBe(false)
     expect(isArtistLink('#')).toBe(false)
+  })
+})
+
+describe('soundcloudEmbed', () => {
+  it('gives a set room for its track list and a single track one bar', () => {
+    expect(soundcloudEmbed('https://soundcloud.com/sabelomoloi07/sets/late-bloomer').height).toBe(450)
+    expect(soundcloudEmbed('https://soundcloud.com/sabelomoloi07/still-doing-me-2').height).toBe(166)
+    expect(soundcloudEmbed('#')).toBeNull()
   })
 })
 

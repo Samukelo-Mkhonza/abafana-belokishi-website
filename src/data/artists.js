@@ -51,7 +51,7 @@ export const ARTISTS = [
     slug: 'assign',
     image: asset('images/web/artists/assign.webp'),
     thumb: asset('images/web/artists/assign-sm.webp'),
-    bio: "Assign is a rapper. On streaming services he goes by Assign_ZA, and he has been posting freestyles on Instagram regularly since 2023. His first Spotify single, X's Change, came out in June 2026. The Get Back, a four-track EP, is on YouTube. In September 2026 he released Your Son Can Rap - Prelude, four more tracks made with the producer IIILESTDON. His single They Know followed in November 2026.",
+    bio: "Assign is a rapper. On streaming services he goes by Assign_ZA, and he has been posting freestyles on Instagram regularly since 2023. His first Spotify single, X's Change, came out in June 2026. The Get Back, a four-track EP, is on YouTube. In June 2026 he put its songs together with Still Doing Me and three more on SoundCloud as I got back and im still doing me. In September 2026 he released Your Son Can Rap - Prelude, four more tracks made with the producer IIILESTDON. His single They Know followed in November 2026.",
     socials: [
       { platform: 'Instagram',  href: 'https://www.instagram.com/assign_da_yungkid?igsh=MXd3MDJoemdmYjkwZw==', handle: '@assign_da_yungkid' },
       { platform: 'Spotify',    href: 'https://open.spotify.com/artist/3XoiNab3csSA07GnFOxptt', handle: 'Assign_ZA' },

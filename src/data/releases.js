@@ -80,6 +80,14 @@ export const RELEASES = [
     description: "Assign's first single on Spotify, released 26 June 2026. No features, just Assign.",
   },
   {
+    title: 'I got back and im still doing me',
+    artist: 'Assign',
+    type: 'EP · 2026',
+    image: 'https://i1.sndcdn.com/artworks-nKDQ0fooHvS3i9xK-lzzrgg-t300x300.jpg',
+    links: [{ label: 'SoundCloud', href: 'https://soundcloud.com/sabelomoloi07/sets/late-bloomer' }],
+    description: 'Eight tracks on SoundCloud from June 2026: Snowball Effect, Intuitive, Still Doing Me, Intro, G-Unit, Never, I Get Lonely and Ending/Outro. It brings together Still Doing Me and the four songs from The Get Back.',
+  },
+  {
     title: 'The Get Back',
     artist: 'Assign',
     type: 'EP · YouTube',

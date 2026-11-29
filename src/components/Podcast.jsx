@@ -32,6 +32,7 @@ export default function Podcast() {
               title="episode 1 with Nosipho Ncayiyana"
               provider="YouTube"
               poster={CHANNELS.podcastEpisodeThumb}
+              fallback={CHANNELS.podcastEpisode}
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             />
             <div className="podcast__episode">

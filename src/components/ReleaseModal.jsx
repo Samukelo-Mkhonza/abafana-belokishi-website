@@ -72,7 +72,7 @@ export default function ReleaseModal({ release, onClose, onSelect }) {
               <Embed key={player.src} compact src={player.src} height={player.height} title={`${release.title} on Spotify`} provider="Spotify" />
             )}
             {isYouTube && release.embedSrc && (
-              <Embed key={release.embedSrc} src={release.embedSrc} ratio="16 / 9" title={`${release.title} on YouTube`} provider="YouTube" poster={release.image} />
+              <Embed key={release.embedSrc} src={release.embedSrc} ratio="16 / 9" title={`${release.title} on YouTube`} provider="YouTube" poster={release.image} fallback={link.href} />
             )}
           </section>
         )}

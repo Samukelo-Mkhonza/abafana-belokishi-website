@@ -88,7 +88,7 @@ export default function ListenEverywhere() {
       </div>
 
       <div id="listen-panel" role="tabpanel" aria-labelledby={`listen-tab-${tab.id}`} className="listen__player">
-        <Embed key={tab.id} src={tab.src} height={tab.height} ratio={tab.ratio} poster={tab.poster} title={tab.title} provider={tab.label} />
+        <Embed key={tab.id} src={tab.src} height={tab.height} ratio={tab.ratio} poster={tab.poster} title={tab.title} provider={tab.label} fallback={tab.id === 'youtube' ? tab.href : undefined} />
       </div>
     </div>
   );

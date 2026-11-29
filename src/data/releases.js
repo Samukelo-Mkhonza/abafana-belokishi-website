@@ -3,8 +3,8 @@ import { asset } from '../lib/asset';
 export const YT_PLAYLIST_URL = 'https://www.youtube.com/playlist?list=PLky-eQTbtiYxoX_693z9MR9F8vFYExSZQ';
 export const YT_PLAYLIST_EMBED_SRC = 'https://www.youtube-nocookie.com/embed/videoseries?list=PLky-eQTbtiYxoX_693z9MR9F8vFYExSZQ';
 
-const KING_FERGO_SPOTIFY = 'https://open.spotify.com/artist/2tyq2nUN54HaJX4FkjRkuJ';
-const sp = { label: 'Spotify', href: KING_FERGO_SPOTIFY };
+// Every release links to its own Spotify album, so its sleeve plays that record.
+const spotify = (id) => ({ label: 'Spotify', href: `https://open.spotify.com/album/${id}` });
 
 const dz = (hash) =>
   `https://cdn-images.dzcdn.net/images/cover/${hash}/500x500-000000-80-0-0.jpg`;
@@ -77,7 +77,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2026',
     image: dz('3155b0c5180c2fc4376f0f68650d3f13'),
-    links: [sp],
+    links: [spotify('2cp8QOgyI0NMOrReYaczcr')],
     description: 'King Fergo and Structure, released 14 May 2026.',
   },
   {
@@ -85,7 +85,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2024',
     image: dz('52e1d201f9d0c3544daa0a3b1e4b288c'),
-    links: [sp],
+    links: [spotify('6fua7wJw2bsdHiMmamkAza')],
     description: 'A King Fergo solo single, released 30 August 2024.',
   },
   {
@@ -93,7 +93,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2023',
     image: dz('21cc1674a0127495da26f510182b11e7'),
-    links: [sp],
+    links: [spotify('4meAvMmOmeYbQakV1XUkpz')],
     description: 'A King Fergo solo single, released 3 November 2023.',
   },
   {
@@ -101,7 +101,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2023',
     image: dz('628e5cc9ac8986cd33872d5f5e77bb4c'),
-    links: [sp],
+    links: [spotify('4i6MYzvHB3Cy3GLNW3vSBx')],
     description: 'Hip-hop with sab and Trevor, released 31 October 2023.',
   },
   {
@@ -109,7 +109,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2023',
     image: dz('a6b128ce93aeb9ea66463f06fa747310'),
-    links: [sp],
+    links: [spotify('3mmdMNF5Hrz5ewm89AHeHR')],
     description: 'A hip-hop posse cut from 16 June 2023. King Fergo shares it with Structure, Rhyme Tyme, Rude P and Styl Makhathaza.',
   },
   {
@@ -117,7 +117,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2023',
     image: dz('92d378e2038debd5e494d0cb23391cea'),
-    links: [sp],
+    links: [spotify('7uVldVYLYWXL8z7WUdnneB')],
     description: 'Hip-hop with sab, released 1 June 2023.',
   },
   {
@@ -125,7 +125,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2023',
     image: dz('2da3d3dbc7761461a62d663aeec290b9'),
-    links: [sp],
+    links: [spotify('3fxA3s1kc4au5IAyza6Sy2')],
     description: 'A freestyle with Turn Twenty, released 17 February 2023.',
   },
   {
@@ -141,7 +141,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Single · 2021',
     image: dz('2534d290e10315cc11c7cbef7d256db1'),
-    links: [sp],
+    links: [spotify('2K9cpFONcBnLowvsKXVlEC')],
     description: 'A radio edit of Ubomi with Structure, released 17 December 2021. The full version, which also has Akhonna on it, is on Amapiano Kwa-K. Ubomi means "life" in isiXhosa.',
   },
   {
@@ -149,7 +149,7 @@ export const RELEASES = [
     artist: 'King Fergo',
     type: 'Album · 2021',
     image: dz('7c66950e59cd184fd7d78a013cbf5d86'),
-    links: [sp],
+    links: [spotify('43s9L8fK9SSmSCQ02CwGrP')],
     description: 'Seven tracks, released 11 December 2021, almost exactly a year after the first volume. Abafana Belokishi, Potsoyi and Kwaze Kwamnandi are on it.',
   },
   {

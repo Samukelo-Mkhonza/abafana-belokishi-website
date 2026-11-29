@@ -1,8 +1,8 @@
 import { useEffect, useRef } from 'react';
-import { FaSpotify, FaYoutube } from 'react-icons/fa';
+import { FaSoundcloud, FaSpotify, FaYoutube } from 'react-icons/fa';
 import Modal from './ui/Modal';
 import Embed from './ui/Embed';
-import { spotifyEmbed } from '../lib/embeds';
+import { spotifyEmbed, soundcloudEmbed } from '../lib/embeds';
 import { largeCover } from '../lib/asset';
 import { RELEASES, YT_PLAYLIST_URL } from '../data/releases';
 
@@ -12,7 +12,9 @@ const MORE_COUNT = 3;
 export default function ReleaseModal({ release, onClose, onSelect }) {
   const link = release.links?.[0];
   const isYouTube = link?.label === 'YouTube';
-  const player = !isYouTube && link ? spotifyEmbed(link.href) : null;
+  const isSoundCloud = link?.label === 'SoundCloud';
+  const isSpotify = link?.label === 'Spotify';
+  const player = isSpotify ? spotifyEmbed(link.href) : isSoundCloud ? soundcloudEmbed(link.href) : null;
   // RELEASES is newest first, so these are the artist's most recent other records.
   const more = onSelect
     ? RELEASES.filter((r) => r.artist === release.artist && r !== release).slice(0, MORE_COUNT)
@@ -50,9 +52,14 @@ export default function ReleaseModal({ release, onClose, onSelect }) {
           <h2 className={`sleeve__title ${release.title.length > 18 ? 'sleeve__title--long' : ''}`}>{release.title}</h2>
           <p className="sleeve__artist">{release.artist}</p>
           <div className="sleeve__actions">
-            {link && !isYouTube && (
+            {isSpotify && (
               <a href={link.href} target="_blank" rel="noreferrer" className="btn btn--spotify btn--sm">
                 <FaSpotify aria-hidden="true" /> Open in Spotify
+              </a>
+            )}
+            {isSoundCloud && (
+              <a href={link.href} target="_blank" rel="noreferrer" className="btn btn--soundcloud btn--sm">
+                <FaSoundcloud aria-hidden="true" /> Open in SoundCloud
               </a>
             )}
             <a href={isYouTube ? link.href : YT_PLAYLIST_URL} target="_blank" rel="noreferrer" className="btn btn--ghost btn--sm">
@@ -69,7 +76,7 @@ export default function ReleaseModal({ release, onClose, onSelect }) {
           <section className="sleeve__section" aria-label="Player">
             <h3 className="sleeve__heading">Listen</h3>
             {player && (
-              <Embed key={player.src} compact src={player.src} height={player.height} title={`${release.title} on Spotify`} provider="Spotify" />
+              <Embed key={player.src} compact src={player.src} height={player.height} title={`${release.title} on ${link.label}`} provider={link.label} />
             )}
             {isYouTube && release.embedSrc && (
               <Embed key={release.embedSrc} src={release.embedSrc} ratio="16 / 9" title={`${release.title} on YouTube`} provider="YouTube" poster={release.image} fallback={link.href} />

@@ -1322,6 +1322,15 @@ section[id]:focus { outline: none; }
 .embed--bare .embed__facade::before { background: linear-gradient(to top, rgb(0 0 0 / 0.7), rgb(0 0 0 / 0.1) 55%); }
 .embed--bare .embed__text { position: absolute; inset: auto var(--space-4) var(--space-3); justify-items: start; }
 .embed--bare .embed__play { width: 72px; height: 72px; }
+.embed__fallback {
+  display: inline-block;
+  margin-top: var(--space-2);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.embed__fallback:hover { color: var(--text); }
 
 /* ==========================================================================
    Podcast — always dark, like a stage

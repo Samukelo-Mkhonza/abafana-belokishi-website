@@ -21,6 +21,7 @@ export const CHANNELS = {
     '&color=%23ff5500&auto_play=false&hide_related=false' +
     '&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true',
   tiktok: 'https://www.tiktok.com/@abafanabelokishipodcast',
+  podcastEpisode: 'https://www.youtube.com/watch?v=3GND3LlMTq0',
   podcastEpisodeEmbed: 'https://www.youtube-nocookie.com/embed/3GND3LlMTq0?autoplay=1',
   podcastEpisodeThumb: 'https://i.ytimg.com/vi/3GND3LlMTq0/sddefault.jpg',
 };

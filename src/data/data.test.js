@@ -16,6 +16,12 @@ describe('release catalogue', () => {
     RELEASES.forEach((r) => expect(names).toContain(r.artist))
   })
 
+  it('links every Spotify release to that record, not the artist page', () => {
+    RELEASES.flatMap((r) => r.links)
+      .filter((l) => l.label === 'Spotify')
+      .forEach((l) => expect(l.href).toMatch(/^https:\/\/open\.spotify\.com\/(album|track)\/\w{22}$/))
+  })
+
   it('features a release that exists and reports the first release year', () => {
     expect(RELEASES).toContain(FEATURED_RELEASE)
     expect(FIRST_RELEASE_YEAR).toBe(2020)

@@ -81,12 +81,14 @@ describe('Releases', () => {
   })
 
   it('offers more from the same artist and swaps the sleeve in place', () => {
+    // The newest release by an artist with more than one, so there is more to offer.
+    const first = RELEASES.find((r) => RELEASES.some((o) => o !== r && o.artist === r.artist))
     render(<Releases />)
-    fireEvent.click(cards()[0])
-    const dialog = screen.getByRole('dialog', { name: RELEASES[0].title })
+    fireEvent.click(cards().find((c) => c.textContent.includes(first.title)))
+    const dialog = screen.getByRole('dialog', { name: first.title })
 
-    const next = RELEASES.find((r) => r.artist === RELEASES[0].artist && r !== RELEASES[0])
-    const more = within(dialog).getByRole('region', { name: `More from ${RELEASES[0].artist}` })
+    const next = RELEASES.find((r) => r.artist === first.artist && r !== first)
+    const more = within(dialog).getByRole('region', { name: `More from ${first.artist}` })
     fireEvent.click(within(more).getByRole('button', { name: new RegExp(next.title) }))
 
     const swapped = screen.getByRole('dialog', { name: next.title })

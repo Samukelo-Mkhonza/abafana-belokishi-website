@@ -25,11 +25,11 @@ describe('NewReleasePopup', () => {
     render(<NewReleasePopup />)
     await findDialog()
     expect(
-      screen.getByRole('heading', { name: /ngiyam'thanda/i })
+      screen.getByRole('heading', { name: /first touch/i })
     ).toBeInTheDocument()
     expect(
       screen.getByRole('link', { name: /listen on spotify/i })
-    ).toHaveAttribute('href', 'https://open.spotify.com/album/1WQSuk54VomPv8GDE6Msya')
+    ).toHaveAttribute('href', 'https://open.spotify.com/album/3PjTFhayVm3C8mk9O5BTVg')
   })
 
   it('dismisses when the close button is pressed', async () => {

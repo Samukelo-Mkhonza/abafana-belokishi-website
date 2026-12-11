@@ -15,6 +15,14 @@ const YT_EMBED_SRC = YT_PLAYLIST_EMBED_SRC;
 // Deezer in September 2026; keep descriptions to facts that can be checked.
 export const RELEASES = [
   {
+    title: 'First Touch',
+    artist: 'Structure',
+    type: 'EP · 2026',
+    image: 'https://i.scdn.co/image/ab67616d00001e02a63a49b0b19581c4ff516153',
+    links: [spotify('3PjTFhayVm3C8mk9O5BTVg')],
+    description: "Structure's first release under his own name, out 3 December 2026. Both tracks, Banger and Jebha, are with King Fergo.",
+  },
+  {
     title: 'They Know',
     artist: 'Assign',
     type: 'Single · 2026',
@@ -212,6 +220,6 @@ export const RELEASES = [
 
 // The hero card and the new-release card feature this one. It is set by hand rather
 // than taken from the top of the list so the label chooses what leads the page.
-export const FEATURED_RELEASE = RELEASES.find((r) => r.title === "Ngiyam'thanda");
+export const FEATURED_RELEASE = RELEASES.find((r) => r.title === 'First Touch');
 
 export const FIRST_RELEASE_YEAR = Math.min(...RELEASES.map((r) => Number(r.type.match(/\d{4}/)?.[0] ?? Infinity)));

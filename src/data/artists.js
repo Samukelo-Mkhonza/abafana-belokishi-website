@@ -27,6 +27,7 @@ export const ARTISTS = [
       { platform: 'Instagram', href: 'https://www.instagram.com/structure_sa?igsh=eHZmdmR3Z2d6cTdz', handle: '@structure_sa' },
       { platform: 'Facebook', href: 'https://www.facebook.com/share/1CtppavLT5/?mibextid=wwXIfr', handle: 'Structure' },
       { platform: 'Spotify',   href: 'https://open.spotify.com/artist/0VbuaBhWNM9RrL3CbJzkZJ', handle: 'Structure' },
+      { platform: 'YouTube',   href: 'https://www.youtube.com/@structure-dalla-g', handle: '@structure-dalla-g' },
       { platform: 'TikTok',   href: 'https://www.tiktok.com/@structure_02ab?_r=1&_t=ZS-96cxpfQHaDa', handle: '@structure_02ab' },
     ],
   },

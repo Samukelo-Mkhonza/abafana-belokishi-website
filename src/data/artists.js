@@ -22,11 +22,11 @@ export const ARTISTS = [
     slug: 'structure',
     image: asset('images/web/artists/structure.webp'),
     thumb: asset('images/web/artists/structure-sm.webp'),
-    bio: "Structure sings on most of King Fergo's early amapiano records. He is on SBWL, King Fergo's first single, and on all eight tracks of Amapiano Kwa-K (2020). You can also hear him on four songs on Abafana Belokishi (KePiano One Way), on the 2021 posse cut MOLO, and on Gutara, which came out in May 2026.",
+    bio: "Structure sings on most of King Fergo's early amapiano records. He is on SBWL, King Fergo's first single, and on all eight tracks of Amapiano Kwa-K (2020). You can also hear him on four songs on Abafana Belokishi (KePiano One Way), on the 2021 posse cut MOLO, and on Gutara, which came out in May 2026.\n\nIn December 2026 he put out First Touch, his first release under his own name: two tracks, Banger and Jebha, both with King Fergo.",
     socials: [
       { platform: 'Instagram', href: 'https://www.instagram.com/structure_sa?igsh=eHZmdmR3Z2d6cTdz', handle: '@structure_sa' },
       { platform: 'Facebook', href: 'https://www.facebook.com/share/1CtppavLT5/?mibextid=wwXIfr', handle: 'Structure' },
-      { platform: 'Spotify',   href: 'https://open.spotify.com/artist/38T4Uot8ZO7hCPzHzPreea', handle: 'Structure' },
+      { platform: 'Spotify',   href: 'https://open.spotify.com/artist/0VbuaBhWNM9RrL3CbJzkZJ', handle: 'Structure' },
       { platform: 'TikTok',   href: 'https://www.tiktok.com/@structure_02ab?_r=1&_t=ZS-96cxpfQHaDa', handle: '@structure_02ab' },
     ],
   },

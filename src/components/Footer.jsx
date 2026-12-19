@@ -14,7 +14,7 @@ export default function Footer() {
 
         <div className="site-footer__top">
           <div className="site-footer__brand">
-            <img src={asset('images/web/logo-dark.webp')} alt="" width="48" height="48" loading="lazy" />
+            <img src={asset('images/web/logo-dark.webp')} alt="" width="65" height="40" loading="lazy" />
             <p className="site-footer__tagline">Born from the township. Built for the world.</p>
           </div>
 

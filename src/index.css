@@ -404,7 +404,8 @@ section[id]:focus { outline: none; }
   gap: var(--space-3);
   min-width: 0;
 }
-.brand__logo { width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0; }
+/* The AB mark is about 1.6 times as wide as it is tall. */
+.brand__logo { width: auto; height: 32px; flex-shrink: 0; }
 .brand__text { display: flex; flex-direction: column; min-width: 0; line-height: 1; }
 .brand__name {
   font-family: var(--font-display);
@@ -541,7 +542,7 @@ section[id]:focus { outline: none; }
   .site-header__inner { gap: var(--space-2); }
   .site-header__actions { gap: var(--space-1); }
   .brand { gap: var(--space-2); }
-  .brand__logo { width: 36px; height: 36px; }
+  .brand__logo { height: 28px; }
   .brand__name { font-size: 1.1rem; letter-spacing: 0.03em; }
   .brand__sub { letter-spacing: 0.22em; }
 }
@@ -1528,7 +1529,7 @@ section[id]:focus { outline: none; }
   padding-block: var(--space-6) var(--space-7);
   border-block: 1px solid #f3f1ec;
 }
-.site-footer__brand img { width: 48px; height: 48px; border-radius: 50%; margin-bottom: var(--space-4); }
+.site-footer__brand img { width: auto; height: 40px; margin-bottom: var(--space-4); }
 .site-footer__tagline { font-family: var(--font-display); font-size: 1.5rem; line-height: 1; letter-spacing: var(--tracking-display); text-transform: uppercase; color: #f3f1ec; max-width: 14rem; }
 .site-footer__heading {
   margin-bottom: var(--space-3);

@@ -26,3 +26,9 @@ updates:
     labels:
       - dependencies
       - github-actions
+    groups:
+      # Every github/codeql-action step must run the same version, so they
+      # update together; one PR per step fails CodeQL until both land.
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"

@@ -104,6 +104,8 @@ npm run images
 
 Regenerates the web-sized WebP files, icons and social preview image in `public/images/web/` from the originals in `assets-source/`. Run it after adding or replacing a photo, logo or cover.
 
+The logo comes from `assets-source/ab-logo-2026-light.jpg` and `ab-logo-2026-dark.jpg`. If you replace that artwork, first run `python3 scripts/extract-logo-mark.py` (it needs Pillow and NumPy) to cut the AB mark out onto a transparent background for the header and footer, then `npm run images`.
+
 ## Project Structure
 
 ```

@@ -57,11 +57,12 @@ describe('Artists', () => {
     expect(links[0]).toHaveAttribute('href', 'https://open.spotify.com/album/4N8GqmgLJfbzyRSY0dnbKA')
   })
 
-  it('leaves the releases list out for an artist with none under their own name', () => {
+  it("lists Structure's own release, First Touch, in his profile", () => {
     render(<Artists />)
     fireEvent.click(screen.getByRole('button', { name: /^Structure/ }))
     const dialog = screen.getByRole('dialog', { name: 'Structure' })
-    expect(within(dialog).queryByRole('region', { name: /latest releases/i })).toBeNull()
+    const releases = within(dialog).getByRole('region', { name: /latest releases by structure/i })
+    expect(within(releases).getByRole('link')).toHaveAttribute('href', 'https://open.spotify.com/album/3PjTFhayVm3C8mk9O5BTVg')
   })
 
   it('keeps the player as a single bar until it is played', () => {

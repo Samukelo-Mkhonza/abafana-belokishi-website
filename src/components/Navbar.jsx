@@ -132,7 +132,7 @@ export default function Navbar({ theme, onToggle }) {
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="container site-header__inner">
         <a href="#top" className="brand" onClick={(e) => go(e, '#top')}>
-          <img src={asset(logo)} alt="" width="40" height="40" className="brand__logo" />
+          <img src={asset(logo)} alt="" width="52" height="32" className="brand__logo" />
           <span className="brand__text">
             <span className="brand__name">Abafana Belokishi</span>
             <span className="brand__sub">Entertainment</span>

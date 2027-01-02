@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
-    "@fontsource/bebas-neue": "^5.3.1",
+    "@fontsource/bebas-neue": "^6.0.0",
     "framer-motion": "^15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
